@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Path</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gradient-to-br from-black via-purple-900 to-black min-h-screen flex items-center justify-center p-4">
+
+    <form class="max-w-3xl w-full bg-white shadow-2xl rounded-2xl p-8 space-y-6 relative">
+        <h2 class="text-2xl font-bold text-purple-900 text-center font-['Playfair_Display']">Your Music 🎵 Path</h2>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <div>
+                <label class="block text-sm font-medium text-gray-700">Experience Level</label>
+                <select id="experience"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-purple-500">
+                    <option value="">Choose Level</option>
+                    <option value="novice">Novice</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                </select>
+                <span id="experienceError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700">Musical Instrument</label>
+                <select id="instruments"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-purple-500">
+                    <option value="">Choose Path</option>
+                    <option value="piano">Piano🎹</option>
+                    <option value="guitar">Guitar🎸</option>
+                    <option value="drums">Drums🥁</option>
+                    <option value="vocalist">Vocals🎙️</option>
+                    <option value="violin">Violin🎻</option>
+                    <option value="saxophonist">Saxophone🎷</option>
+                </select>
+                <span id="instrumentsError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-gray-700">Training Cost</label>
+            <select id="duration"
+                class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-purple-500">
+                <option value="">Select Duration/Cost</option>
+                <option value=" ₦200,000 3 months (Standard)">₦200,000 3 months(Standard)</option>
+                <option value=" ₦500,000 6 months (Intermediate)">₦500,000 6 months(Intermediate)</option>
+                <option value="₦800,000 1 Year (Mastery)"> ₦800,0001 Year(Mastery)</option>
+            </select>
+            <span id="durationError" class="text-red-600 text-xs font-bold"></span>
+        </div>
+
+        <h2 class="text-lg font-semibold text-gray-700 border-b pb-2">Assign Your Tutor</h2>
+        <div id="tutorSection" class="space-y-4">
+            <div id="pianoContainer" style="display: none;">
+                <select id="piano" class="w-full border p-2 rounded-md">
+                    <option value="">Select Piano Tutor</option>
+                    <option value="edwards">Mr Edwards Onuche</option>
+                    <option value="freeman">Mr Liberty Freeman</option>
+                    <option value="joy">Miss Joy Bello</option>
+                </select>
+                <span id="pianoError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <div id="guitarContainer" style="display: none;">
+                <select id="guitar" class="w-full border p-2 rounded-md">
+                    <option value="">Select Guitar Tutor</option>
+                    <option value="andrew">Mr Andrew Ayo</option>
+                    <option value="jams">Miss Williams James</option>
+                    <option value="barnes">Mr Kelvin Barnes</option>
+                </select>
+                <span id="guitarError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <div id="drumsContainer" style="display: none;">
+                <select id="drums" class="w-full border p-2 rounded-md">
+                    <option value="">Select Drum Tutor</option>
+                    <option value="theophilus">Master Theophilus</option>
+                    <option value="sam">Master Sam Kings</option>
+                    <option value="amaka">Miss Amaka Praise</option>
+                </select>
+                <span id="drumsError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <div id="vocalistContainer" style="display: none;">
+                <select id="vocalist" class="w-full border p-2 rounded-md">
+                    <option value="">Select Vocalist</option>
+                    <option value="williams">Mr Williams Edoh</option>
+                    <option value="blessing">Mrs Blessing Odoh</option>
+                    <option value="uju">Mis Ann Uju</option>
+                </select>
+                <span id="vocalistError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <div id="violinContainer" style="display: none;">
+                <select id="violin" class="w-full border p-2 rounded-md">
+                    <option value="">Select Violinist</option>
+                    <option value="mary">Miss Mary Steven</option>
+                    <option value="peter">Mr Peter Edoh</option>
+                    <option value="john">Mr John Jerry</option>
+                </select>
+                <span id="violinError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <div id="saxophonistContainer" style="display: none;">
+                <select id="saxophonist" class="w-full border p-2 rounded-md">
+                    <option value="">Select Saxophonist</option>
+                    <option value="peter">Mr Peter Madu</option>
+                    <option value="brown">Mr Brown Ekele</option>
+                    <option value="lilian">Miss Lilian Ayo</option>
+                </select>
+                <span id="saxophonistError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+        </div>
+
+        <button type="button" id="carrer_btn"
+            class="w-full bg-purple-600 text-white py-3 rounded-lg font-bold hover:bg-purple-700 transition">Next</button>
+    </form>
+    <div id="successModal" class="hidden fixed inset-0 z-50 bg-black bg-opacity-60 flex items-center justify-center p-4">
+        <div class="absolute inset-0 backdrop-blur-sm"></div>
+
+        <div class="relative bg-white rounded-xl shadow-2xl max-w-md w-full p-8 text-center">
+            <div class="mb-4 text-purple-600">
+                <div class="text-5xl mb-2">Congratulations 🎉</div>
+            </div>
+
+                <div
+                class="bg-purple-100 rounded-lg p-4 text-left text-sm text-gray-700 mb-6 space-y-2 border border-purple-100">
+                <p><strong>Student:</strong> <span id="modalFullName" class="text-purple-900 font-semibold"></span></p>
+                <p><strong>Age:</strong> <span id="modalAge"></span></p>
+
+                <p><strong>Path:</strong> <span id="modalPath" class="text-purple-900 font-semibold"></span></p>
+                <p><strong>Experience:</strong> <span id="modalExperience" class="text-purple-900 font-semibold"></span></p>
+                <p><strong>Cost:</strong> <span id="modalDuration" class="text-purple-900 font-semibold"></span></p>
+                <p><strong>Guardian:</strong> <span id="modalGuardian" class="text-purple-900 font-semibold"></span></p>
+                <p><strong>medical Conditions:</strong> <span id="modalMedicalConditions"class="text-purple-900 font-semibold"></span></p>
+            </div>
+
+
+            <button onclick="window.location.href='index.html'"
+                class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-lg transition duration-200">
+                Back to Home
+            </button>
+        </div>
+    </div>
+    <script src="./carrer.js"></script>
+</body>
+
+</html>

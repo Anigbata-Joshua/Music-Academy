@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health/Session</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body class="m-0 p-0 bg-gradient-to-br from-black via-purple-900 to-black min-h-screen flex items-center justify-center transition-all duration-500">
+
+    <form class="max-w-3xl mx-auto bg-white shadow-2xl rounded-2xl p-8 space-y-6 ">
+        <h2 class="text-3xl font-bold text-purple-900 text-center mb-6 font-sans">Tell Us About Yourself</h2>
+        <p class="text-[#615EA8] font-mono ">This is a safe space.</p>
+        <div>
+            <legend class="block text-gray-600 mb-1">Do you have any medical conditions?</legend>
+            <div class=" space-x-4">
+                <label><input type="radio" name="answer" value="yes" class="mr-1">Yes</label>
+                <label><input type="radio" name="answer" value="no" class="mr-1"> No</label>
+            </div>
+            <span id="answerError" class="text-red-600 text-xs font-bold"></span>
+        </div>
+        <!-- Health -->
+        <div class="mb-2 hidden block " id="medicalContainer">
+            <label for="medical_conditions" >Please specify</label>
+            <textarea id="medical_conditions" class="border border-gray-200 w-full h-30" placeholder="type here"></textarea>
+            <span id="medicalError" class="text-red-600 text-xs font-bold"></span>
+        </div>
+
+        <!-- Duration -->
+
+        <div>
+            <label class="block text-gray-600 mb-1">Preferred Duration</label>
+            <div class=" space-x-4">
+                <label><input type="radio" name="duration" value="choose" class="mr-1">3 months</label>
+                <label><input type="radio" name="duration" value="choose" class="mr-1"> 6 months</label>
+                <label><input type="radio" name="duration" value="choose" class="mr-1">1 Year</label>
+            </div>
+            <span id="durationError" class="text-red-600 text-xs font-bold"></span>
+        </div>
+        <!-- Session -->
+        <div>
+            <label class="block text-gray-600 mb-1">Session</label>
+            <div class=" space-x-4">
+                <label><input type="radio" name="session" value="mode" class="mr-1">Physical</label>
+                <label><input type="radio" name="session" value="mode" class="mr-1"> Online</label>
+                <label><input type="radio" name="session" value="mode" class="mr-1"> Hybrid(both)</label>
+            </div>
+            <span id="sessionError" class="text-red-600 text-xs font-bold"></span>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="flex justify-end">
+            <!-- <div>
+                <button id="previous_btn"
+                    class="cursor-pointer rounded-lg text-xlg hover:scale-105 transition text-white px-4 py-2 bg-purple-300"><a
+                        href="./health_session.html"></a>Previous</button>
+            </div> -->
+            <div class="">
+                <button type="button"
+                    class="cursor-pointer rounded-lg hover:scale-105 transition  text-xlg text-white px-6 py-2 bg-purple-600"
+                    id="btn2"><a href="./carrer.html"></a>Next</button>
+            </div>
+        </div>
+
+
+    </form>
+
+
+</body>
+<script src="./health_session.js"></script>
+
+</html>

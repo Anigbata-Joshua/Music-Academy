@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Data</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body
+    class="m-0 p-0 bg-gradient-to-br from-black via-purple-900 to-black min-h-screen flex items-center justify-center transition-all duration-500">
+
+    <form class="max-w-3xl mx-auto bg-white shadow-2xl rounded-2xl p-8 space-y-6 ">
+        <h2 class="text-3xl font-bold text-purple-900 text-center mb-6">🎵 Music School Application</h2>
+        <p class="text-[#615EA8]">Please, carefully fill your information below</p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <!-- First Name -->
+            <div>
+                <label for="first_name" class="block text-gray-700 mb-1">First Name👤</label>
+                <input type="text" id="first_name"
+                    class="w-full border border-gray-200 p-2 rounded-lg focus:ring-2 focus:ring-blue-500">
+                <span id="firstNameError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <!-- Last Name -->
+            <div>
+                <label for="lastName" class="block text-gray-700 mb-1">Last Name👤</label>
+                <input type="text" id="last_name"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="lastNameError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label for="email" class="block text-gray-700 mb-1">Email📧</label>
+                <input type="email" id="email"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="emailError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <!-- Phone -->
+            <div>
+                <label for="phone" class="block text-gray-700 mb-1">Tel☎️</label>
+                <input type="tel" id="phone"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="phoneError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Gender -->
+            <div>
+                <label for="gender">Gender</label>
+                <select class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500"
+                    id="gender">
+                    <option value="">Select gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+
+                </select>
+                <span id="genderError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <!-- Age -->
+
+            <div>
+                <label for="age" class="block text-gray-700 mb-1 ">Date of Birth</label>
+                <input type="date" id="age"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="ageError" class="text-red-600 text-xs font-bold"></span>
+                <span id="minorError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+        </div>
+
+        <!-- Guardian Name -->
+        <div>
+            <h2 class="hidden guardian_header text-xl font-semibold text-gray-800 border-b pb-2">Guardian Information
+            </h2>
+
+        </div>
+        <div class="hidden guardian_info grid md:grid-cols-2 gap-6">
+            <div>
+                <label for="guardianName" class="block text-gray-700 mb-1">Guardian Name</label>
+                <input type="text" id="guardian_name"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="guardianNameError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <!-- Guardian's Relationship -->
+            <div>
+
+                <label for="guardianRelationship" class="block text-gray-700 mb-1">Relationship</label>
+                <select class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-blue-500"
+                    id="relationship">
+                    <option value="">Select</option>
+                    <option>Parent</option>
+                    <option>Siblings</option>
+                    <option>Uncle</option>
+                    <option>Aunty</option>
+                </select>
+                <span id="relationshipError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+
+            <!-- Guardian Phone -->
+            <div>
+                <label for="guardianPhone" class="block text-gray-700 mb-1 ">Guardian Tel☎️</label>
+                <input type="tel" id="guardian_phone"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="guardianPhoneError" class="text-red-600 text-xs font-bold"></span>
+            </div>
+            <!-- City of Residence -->
+            <div>
+                <label for="text" class="block text-gray-700 mb-1">City of Residence</label>
+                <input type="text" id="city_name"
+                    class="w-full border border-gray-200 p-2 rounded-md focus:ring-2 focus:ring-blue-500">
+                <span id="cityError" class="text-red-600 text-xs font-bold" class="text-red-600 text-sm"></span>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="flex justify-end">
+            <!-- <div>
+                <button id="music_previous"
+                    class="cursor-pointer rounded-lg text-xlg hover:scale-105 transition text-white px-4 py-2 bg-purple-300"><a
+                        href="./music.html"></a>Previous</button>
+            </div> -->
+            <div class="">
+                <button type="button"
+                    class="cursor-pointer rounded-lg hover:scale-105 transition  text-xlg text-white px-6 py-2 bg-purple-600"
+                    id="btn"><a href="./health_session.html"></a>Next</button>
+            </div>
+        </div>
+
+    </form>
+</body>
+<script src="./personal_info.js"></script>
+
+</html>
